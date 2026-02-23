@@ -174,7 +174,7 @@ This chapter demonstrates how to use the MPLAB X IDE to program a PIC® device w
     <br>Right click the `Example_Project.X` project and select Clean and Build.
     <br><img src="images/Program_Clean_and_Build.png" width="600">
 
-5.  Select **PICxxxxx Curiosity Nano** in the Connected Hardware Tool section of the project settings:
+5.  Select PICxxxxx Curiosity Nano in the Connected Hardware Tool section of the project settings:
     <br>Right click the project and click Properties.
     <br>Click the arrow under the Connected Hardware Tool.
     <br>Select PICxxxxx Curiosity Nano (click the SN), click **Apply** and then click **OK**:
